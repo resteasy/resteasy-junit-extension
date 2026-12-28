@@ -18,7 +18,7 @@
     <description>Documentation for the RESTEasy JUnit extension</description>
 
     <properties>
-        <version.asciidoctor.maven.plugin>3.2.0</version.asciidoctor.maven.plugin>
+        <version.asciidoctor.maven.plugin>3.3.0</version.asciidoctor.maven.plugin>
     </properties>
 
     <build>
